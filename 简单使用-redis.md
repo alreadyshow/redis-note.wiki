@@ -42,15 +42,15 @@ redis 提供了 setnx (means SET-if-not-exists) 我们来测试一下
 `set exist "yes"`  
 `expire exist 120`  `=> (integer) 1`  
 此时我们给一个不存在的 keyname 设置一下
-`expire dd 120 `  `=> (integer) 0 `
-
-expire 返回值 
+`expire dd 120 `  `=> (integer) 0 `  
+  
+expire 返回值  
 1 if the timeout was set.  
 0 if key does not exist or the timeout could not be set.  
-
+  
 `ttl exist`  `=> (integer) 34`  已存在的 keyname 且关联 expire  
 `ttl dd `  `=> (integer) -2`  不存在的 keyname  
 `ttl num`  `=> (integer) -1`  已存在 keyname 未关联 expire  
-
+  
 官方解释  
-returns the remaining time to live in seconds of a key that has an EXPIRE set.If the key does not have an associated expire, -1 is returned. If the key does not exist, -2 is returned.  
+returns the remaining time to live in seconds of a key that has an EXPIRE set.If the key does not have an associated  expire, -1 is returned. If the key does not exist, -2 is returned.  
