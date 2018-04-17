@@ -5,6 +5,5 @@
 
 
 
-Welcome to the redis-note wiki!
 
 
