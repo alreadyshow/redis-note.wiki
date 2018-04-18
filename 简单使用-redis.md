@@ -35,6 +35,7 @@ redis 提供了 setnx (means SET-if-not-exists) 我们来测试一下
 `set str "a"`  `=> ok`  
 `incr str`  `=> (error) ERR value is not an integer or out of range `  
 (证明 0 != false 接着上文) 提示 value 不是一个整型
+[images/incr.png]
 ***
 4. expire 自动删除  a key should only exist for a certain length of time.  
    ttl             returns the number of seconds until it will be deleted.
