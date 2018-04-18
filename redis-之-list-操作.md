@@ -48,3 +48,6 @@ redis 会告诉我们 操作类型 错误
 当前 list 为 test ：a,b,c,d
 `lpop test => "a" `  
 `rpop test => "d"`  
+`llen test => (integer) 2`  
+
+
