@@ -57,6 +57,6 @@ service php-fpm restart  //如果是php7.0 可以不用写-fpm
 ```
 7、查看phpinfo  
 出现如下图所示，就说明你的redis扩展安装完成  
-[[php7-redis.png]]  
+[[images/php7-redis.png]]  
 下面就可以尽情的玩耍redis啦  
 就这样
